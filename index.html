@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GuessBuddy – Number Guessing Game</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+
+    <header>
+      <div class="brand">
+        <div class="logo">GN</div>
+        <div>
+          <h1>GuessNumber</h1>
+          <p class="lead">Test your luck with numbers</p>
+        </div>
+      </div>
+
+      <button id="themeToggle" class="theme-toggle">Toggle Theme</button>
+    </header>
+
+    <div class="layout">
+      <section class="card">
+        <div class="status">
+          <div class="badge">Stage: <span id="level">1</span></div>
+          <div class="badge">Remaining Tries: <span id="attempts">6</span></div>
+        </div>
+
+        <div class="message" id="message">
+          Guess a number between 1 and 100.
+        </div>
+
+        <div class="controls">
+          <input type="number" id="guessInput" placeholder="Your guess" />
+          <button id="guessBtn">Submit</button>
+          <button class="ghost" id="hintBtn">Get Hint</button>
+          <button class="ghost" id="restartBtn">Start Over</button>
+        </div>
+
+        <div class="history" id="history"></div>
+      </section>
+
+      <aside class="card">
+        <strong>Game Rules</strong>
+        <p class="fun">
+          The system chooses a secret number.
+          Guess carefully to save attempts.
+          Use hints wisely.
+        </p>
+      </aside>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
